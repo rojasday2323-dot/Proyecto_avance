@@ -1,0 +1,11 @@
+trigger:
+- main
+
+pool:
+  vmImage: 'ubuntu-latest'
+
+steps:
+- script: |
+    echo "Proyecto HTML estático - listar archivos"
+    ls -la
+  displayName: 'Listar archivos del repo'
